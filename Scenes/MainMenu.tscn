@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://c7yo0b6o8s2l0"]
+
+[ext_resource type="Script" uid="uid://bm3dymig6uikf" path="res://Scripts/MainMenu.gd" id="1_tt5f1"]
+
+[node name="MainMenu" type="Control" unique_id=674505573]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tt5f1")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1431746171]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -67.0
+offset_top = -81.5
+offset_right = 67.0
+offset_bottom = 81.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1360261742]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=749459804]
+layout_mode = 2
+text = "не беня."
+
+[node name="NickInput" type="LineEdit" parent="CenterContainer/VBoxContainer" unique_id=524249017]
+layout_mode = 2
+placeholder_text = "Введите ник"
+
+[node name="IPInput" type="LineEdit" parent="CenterContainer/VBoxContainer" unique_id=1988789398]
+layout_mode = 2
+placeholder_text = "Введите IP"
+
+[node name="HostButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2032916161]
+layout_mode = 2
+text = "Создать сервер"
+
+[node name="JoinButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2039900558]
+layout_mode = 2
+text = "Подключиться"

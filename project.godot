@@ -1,0 +1,37 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="MyOnlineGame"
+run/main_scene="uid://c7yo0b6o8s2l0"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="res://icon.svg"
+config/tags=PackedStringArray("multiplayer")
+
+[autoload]
+
+PlayerData="*uid://daws756d3d64l"
+
+[input]
+
+ui_chat_open={
+"deadzone": 0.2,
+"events": []
+}
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
